@@ -1,0 +1,4 @@
+__pycache__/
+# The user's own search settings stay local; the examples ship with the plugin.
+config/*.json
+!config/*.example.json

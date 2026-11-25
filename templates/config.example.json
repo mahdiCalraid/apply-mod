@@ -1,0 +1,32 @@
+{
+  "full_name": "Alex Rivera",
+  "preferred_name": "Alex",
+  "name_on_forms": "preferred",
+  "resume_name": "ALEX RIVERA",
+  "file_prefix": "Alex_Rivera",
+  "email": "alex@example.com",
+  "phone": "(555) 010-0199",
+  "city_state": "Denver, CO",
+  "country": "United States",
+  "links": { "linkedin": "https://www.linkedin.com/in/alexrivera", "github": "", "website": "" },
+  "home_base": "Boulder, CO",
+  "remote_scope": "anywhere in the United States",
+  "location_rule": "remote anywhere in the United States, or on-site/hybrid within about a one-hour drive of Boulder, CO",
+  "nearby_places": ["Denver", "Boulder", "Aurora", "Lakewood", "Longmont", "Broomfield", "Golden"],
+  "sign_in_email": "alex@example.com",
+  "sign_in": { "linkedin": "ask", "google": "ask" },
+  "chrome_profile_hint": "",
+  "legacy_emails": [],
+  "documents": {
+    "resume_max_pages": 2,
+    "letter_max_pages": 1,
+    "letter_words": [250, 400],
+    "page_size": "Letter"
+  },
+  "workflow": {
+    "max_in_progress": 10,
+    "follow_up_days": 10,
+    "notify": "banner",
+    "saved_jobs_remove_closed": "ask"
+  }
+}

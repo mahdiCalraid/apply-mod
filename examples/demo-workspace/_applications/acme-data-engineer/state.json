@@ -1,0 +1,30 @@
+{
+  "schema": "apply-state/1",
+  "state": "needs_you",
+  "needs": "The application asks if you can join an on-call rotation, and the privacy-notice consent box has to be ticked by you in the open Acme tab.",
+  "items": [
+    {
+      "id": "q1",
+      "type": "question",
+      "text": "Acme's form asks: \"Are you able to join an on-call rotation for pipeline incidents (about one week in six)?\"",
+      "options": ["Yes", "No", "Yes, with limits (I'll explain)"],
+      "key": "on-call-rotation",
+      "answer": null
+    },
+    {
+      "id": "t1",
+      "type": "task",
+      "text": "In the agent's tab titled \"Acme Corp Careers - Apply\", tick the box \"I acknowledge the Acme privacy notice\" and leave the tab open. I never tick consent boxes.",
+      "done": false
+    }
+  ],
+  "apply_url": "https://jobs.example.com/acme/data-engineer/apply",
+  "updated_at": "2026-11-12T09:40:00Z",
+  "history": [
+    { "at": "2026-11-12T09:05:00Z", "state": "preparing", "note": "Checklist reviewed, writing documents (example data)" },
+    { "at": "2026-11-12T09:20:00Z", "state": "ready", "note": "Documents built" },
+    { "at": "2026-11-12T09:25:00Z", "state": "approved", "note": "User pressed Apply" },
+    { "at": "2026-11-12T09:26:00Z", "state": "in_progress", "note": "Filling the application in Chrome" },
+    { "at": "2026-11-12T09:40:00Z", "state": "needs_you", "note": "On-call question and privacy-notice consent" }
+  ]
+}

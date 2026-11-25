@@ -1,0 +1,14 @@
+{
+  "name": "apply",
+  "version": "0.3.0",
+  "description": "Job application assistant: /apply <url> analyzes a posting against your profile, shows an editable qualification checklist, tailors your resume and cover letter, fills the application in your Chrome, and lists what only you can do (passwords, consent boxes, questions) in a To do tab.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "workspace": {
+      "type": "string",
+      "title": "Workspace folder",
+      "description": "Absolute path of the folder that holds your job-search workspace (profile, applications, logs). Leave empty to use the folder Claude Code was started in. Run /apply setup to create it.",
+      "default": ""
+    }
+  }
+}

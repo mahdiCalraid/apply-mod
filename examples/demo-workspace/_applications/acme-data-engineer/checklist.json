@@ -1,0 +1,144 @@
+{
+  "schema": "apply-checklist/1",
+  "job": {
+    "id": "acme-data-engineer",
+    "company": "Acme Corp",
+    "title": "Data Engineer",
+    "url": "https://jobs.example.com/acme/data-engineer",
+    "source": "other",
+    "location": "Denver, CO (hybrid, two days a week on-site)",
+    "work_model": "hybrid",
+    "employment_type": "full-time",
+    "compensation": "$120,000 to $145,000",
+    "duplicate_note": null
+  },
+  "summary": "A data platform role building and monitoring batch pipelines in Python and SQL on a cloud warehouse. Strong fit on pipelines, warehouse and degree; orchestration is partial (six months maintaining Airflow); dbt and Kafka are not in your record. Hybrid in Denver, inside your location rule.",
+  "blockers": [],
+  "requirements": [
+    {
+      "id": "R1",
+      "requirement": "3+ years building data pipelines in Python and SQL",
+      "quote": "3+ years of experience building data pipelines in Python and SQL",
+      "weight": "required",
+      "category": "experience",
+      "ai_status": "have",
+      "status": "have",
+      "evidence": [
+        {
+          "source": "resume",
+          "ref": "Brightfield Health",
+          "text": "Build and maintain batch data pipelines in Python and SQL on BigQuery (since Mar 2022)"
+        },
+        {
+          "source": "resume",
+          "ref": "Northwind Analytics",
+          "text": "Wrote SQL queries and Python scripts to clean client data and produce weekly reports"
+        }
+      ],
+      "reasoning": "More than four years of pipeline work at Brightfield Health, on top of earlier SQL and Python at Northwind Analytics.",
+      "proposed_wording": "Build and maintain batch data pipelines in Python and SQL on BigQuery that feed production prediction models (4+ years).",
+      "note": "",
+      "skill": "Data engineering & pipelines",
+      "skill_category": "Programming & data"
+    },
+    {
+      "id": "R2",
+      "requirement": "Cloud data warehouse (BigQuery, Snowflake or Redshift)",
+      "quote": "Hands-on experience with a cloud data warehouse such as BigQuery, Snowflake or Redshift",
+      "weight": "required",
+      "category": "tool",
+      "ai_status": "have",
+      "status": "have",
+      "evidence": [
+        {
+          "source": "resume",
+          "ref": "Brightfield Health",
+          "text": "Data pipelines in Python and SQL on BigQuery; partitioned tables to cut run time from about 3 hours to 40 minutes"
+        }
+      ],
+      "reasoning": "BigQuery is named in the posting and is in the resume with a concrete result.",
+      "proposed_wording": "Cut a nightly feature-build job on BigQuery from about 3 hours to 40 minutes by rewriting SQL transformations and partitioning tables.",
+      "note": "",
+      "skill": "Cloud data warehouses (BigQuery, Snowflake, Redshift)",
+      "skill_category": "Cloud & platforms"
+    },
+    {
+      "id": "R3",
+      "requirement": "Scheduling and monitoring workflows with Airflow or similar",
+      "quote": "Experience scheduling and monitoring workflows with Airflow or a similar orchestrator",
+      "weight": "required",
+      "category": "tool",
+      "ai_status": "partial",
+      "status": "partial",
+      "evidence": [
+        {
+          "source": "user",
+          "ref": "U001",
+          "text": "Covered Airflow DAGs for about six months: fixed failing tasks, added two new DAGs"
+        },
+        {
+          "source": "resume",
+          "ref": "Brightfield Health",
+          "text": "Covered a teammate's Airflow workflows for about six months"
+        }
+      ],
+      "reasoning": "You said for Globex (U001) that you covered Airflow DAGs for about six months. That is real but limited; I did not describe it as owning an orchestration platform.",
+      "proposed_wording": "Maintained and extended Airflow DAGs for scheduled data pipelines at Brightfield Health, including adding two new workflows.",
+      "note": "",
+      "skill": "Workflow orchestration (Airflow, Prefect, Dagster)",
+      "skill_category": "Programming & data"
+    },
+    {
+      "id": "R4",
+      "requirement": "Bachelor's degree in a quantitative field",
+      "quote": "Bachelor's degree in a quantitative field, or equivalent experience",
+      "weight": "required",
+      "category": "education",
+      "ai_status": "have",
+      "status": "have",
+      "evidence": [
+        {
+          "source": "resume",
+          "ref": "Education",
+          "text": "B.S. in Statistics, Front Range State University (2017)"
+        }
+      ],
+      "reasoning": "Statistics is a quantitative field.",
+      "proposed_wording": "B.S. in Statistics, Front Range State University (fictional), 2017.",
+      "note": "",
+      "skill": "Degree (bachelor's, master's, Ph.D.)",
+      "skill_category": "Education & credentials"
+    },
+    {
+      "id": "R5",
+      "requirement": "dbt for testing and documenting transformations",
+      "quote": "Experience with dbt for testing and documenting transformations",
+      "weight": "preferred",
+      "category": "tool",
+      "ai_status": "missing",
+      "status": "missing",
+      "evidence": [],
+      "reasoning": "dbt does not appear in the resume or in your saved facts.",
+      "proposed_wording": null,
+      "note": "",
+      "skill": "Data transformation (dbt)",
+      "skill_category": "Programming & data"
+    },
+    {
+      "id": "R6",
+      "requirement": "Streaming systems such as Kafka",
+      "quote": "Familiarity with streaming systems such as Kafka",
+      "weight": "preferred",
+      "category": "tool",
+      "ai_status": "missing",
+      "status": "missing",
+      "evidence": [],
+      "reasoning": "All of the pipeline work in the resume is batch; no streaming is mentioned.",
+      "proposed_wording": null,
+      "note": "",
+      "skill": "Streaming & messaging (Kafka, Kinesis, Pub/Sub)",
+      "skill_category": "Programming & data"
+    }
+  ],
+  "analyzed_at": "2026-11-12T09:05:00Z"
+}

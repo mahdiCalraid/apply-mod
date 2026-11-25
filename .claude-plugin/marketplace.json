@@ -1,0 +1,11 @@
+{
+  "name": "apply-mod",
+  "owner": { "name": "apply-mod authors" },
+  "plugins": [
+    {
+      "name": "apply",
+      "source": "./",
+      "description": "Job application assistant: analyze postings against your real profile, tailor documents, fill applications in your Chrome, and keep a to-do list for the steps only you can do."
+    }
+  ]
+}

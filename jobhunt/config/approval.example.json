@@ -1,0 +1,13 @@
+{
+ "_doc": "EXAMPLE of the approval record. With no jobhunt/config/approval.json (the default) or granted false, a job-hunt cycle prepares documents and asks before every submission. Claude writes the real file only when the user grants an approval in chat, quoting the user's words and the date: a standing approval sets granted true (replace it when the user changes it; limits here can only be tighter than caps.json, never looser); a batch the user approved in chat is one entry in batches (date, the user's words, the bank keys listed), covers only those jobs, and is written before any of them is submitted.",
+ "granted": false,
+ "granted_on": "2026-01-15",
+ "granted_words": "Yes, apply to the ones you rate 'apply', at most 5 a day.",
+ "scope": "jobs with a Claude 'apply' verdict (TRIAGE.md section 2) that pass ANALYZE with no blocker",
+ "submissions_per_day": 5,
+ "per_company": {"max": 2, "window_days": 30},
+ "batches": [
+  {"approved_on": "2026-01-16", "words": "Apply to these three.", "jobs": ["example-key-1", "example-key-2", "example-key-3"]}
+ ],
+ "notes": ""
+}

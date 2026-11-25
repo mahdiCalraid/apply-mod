@@ -1,0 +1,32 @@
+{
+ "_doc": "EXAMPLE search phrases (fictional data engineer near Boulder, CO, remote in the U.S.). jobhunt/SETUP_JOBHUNT.md builds the user's own queries.json. ats_search_terms: keyword searches for Workday/SmartRecruiters boards without their own 'queries'. himalayas/jobicy/remoteok/rss/hn: public APIs and feeds read by discover.py (set enabled false to pause one). linkedin_browser and browser_sites are NOT fetched by scripts: discover.py only lists the next searches, and Claude reads them in the user's own browser at a human pace (DISCOVER.md B). websearch: queries Claude rotates with its web search tool.",
+ "ats_search_terms": ["data engineer", "analytics engineer"],
+ "himalayas": {"enabled": true, "queries": ["data engineer", "analytics engineer"], "country": "US", "allowed_restrictions": ["United States", "US", "USA", "North America"]},
+ "jobicy": {"enabled": true, "tags": ["data-engineer", "data-science"], "geo": "usa"},
+ "remoteok": {"enabled": true, "tags": ["data-engineer"]},
+ "rss": [
+  {"name": "weworkremotely", "url": "https://weworkremotely.com/categories/remote-programming-jobs.rss", "remote": true}
+ ],
+ "hn": {"enabled": true, "terms": ["data engineer", "analytics engineer"], "location_terms": ["remote", "Denver", "Boulder", "Colorado"]},
+ "linkedin_browser": {
+  "locations": [
+   {"name": "remote", "location": "United States", "remote": true},
+   {"name": "local", "location": "Boulder, Colorado, United States", "distance": "50"}
+  ],
+  "phrases": [
+   {"p": 1, "q": "data engineer"},
+   {"p": 1, "q": "analytics engineer"},
+   {"p": 2, "q": "data platform engineer"},
+   {"p": 3, "q": "logistics data engineer"}
+  ]
+ },
+ "browser_sites": [
+  {"name": "indeed_browser", "url": "https://www.indeed.com/jobs?q={q}&l={l}&fromage=7&sort=date", "l": "Remote", "phrases": ["data engineer"]},
+  {"name": "builtin_browser", "url": "https://builtin.com/jobs/remote?search={q}", "phrases": ["data engineer"], "disabled": true}
+ ],
+ "websearch": [
+  "\"data engineer\" remote site:jobs.ashbyhq.com OR site:boards.greenhouse.io OR site:jobs.lever.co",
+  "\"analytics engineer\" Boulder OR Denver careers",
+  "\"data engineer\" logistics remote United States job"
+ ]
+}

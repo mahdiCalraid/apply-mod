@@ -1,0 +1,32 @@
+{
+  "full_name": "Jordan Lee",
+  "preferred_name": "Jordan",
+  "name_on_forms": "preferred",
+  "resume_name": "JORDAN LEE",
+  "file_prefix": "Jordan_Lee",
+  "email": "jordan.lee@example.com",
+  "phone": "(555) 010-0100",
+  "city_state": "Denver, CO",
+  "country": "United States",
+  "links": { "linkedin": "https://www.linkedin.com/in/jordan-lee-example", "github": "https://github.com/jordan-lee-example", "website": "" },
+  "home_base": "Denver, CO",
+  "remote_scope": "anywhere in the United States",
+  "location_rule": "remote anywhere in the United States, or on-site/hybrid within about a one-hour drive of Denver, CO (Denver, Aurora, Lakewood, Boulder, Englewood, Littleton, Arvada, Westminster)",
+  "nearby_places": ["Denver", "Aurora", "Lakewood", "Boulder", "Englewood", "Littleton", "Arvada", "Westminster"],
+  "sign_in_email": "jordan.lee@example.com",
+  "sign_in": { "linkedin": "use", "google": "ask" },
+  "chrome_profile_hint": "Profile named Personal",
+  "legacy_emails": ["jlee.old@example.com"],
+  "documents": {
+    "resume_max_pages": 2,
+    "letter_max_pages": 1,
+    "letter_words": [250, 400],
+    "page_size": "Letter"
+  },
+  "workflow": {
+    "max_in_progress": 5,
+    "follow_up_days": 7,
+    "notify": "sound",
+    "saved_jobs_remove_closed": "ask"
+  }
+}

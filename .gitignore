@@ -1,0 +1,14 @@
+.DS_Store
+*.log
+.claude-plugin/types/
+# Never commit a real workspace: these belong to one person.
+# Anchored to the repo root so the fictional examples/demo-workspace/ stays tracked.
+/apply_mod/config.json
+/apply_mod/learned/answers.json
+/apply_mod/learned/edits.jsonl
+/_profile/
+/_applications/
+/_logs/
+/FORM_INFORMATION.md
+/AGENT_INSTRUCTIONS.md
+__pycache__/

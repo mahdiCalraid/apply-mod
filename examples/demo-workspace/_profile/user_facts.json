@@ -1,0 +1,22 @@
+{
+  "schema": "apply-user-facts/1",
+  "about": "EXAMPLE DATA for the demo workspace. Written by the Apply pane from your checklist edits; read by ANALYZE, TAILOR and APPLY. See apply_mod/USER_FACTS.md.",
+  "facts": [
+    {
+      "id": "U001",
+      "job": "globex-analytics-engineer",
+      "company": "Globex (fictional)",
+      "title": "Analytics Engineer",
+      "requirement_id": "R6",
+      "requirement": "Workflow orchestration with Airflow, Prefect or similar",
+      "quote": "Experience scheduling and monitoring workflows with Airflow, Prefect or a similar orchestrator",
+      "category": "tool",
+      "weight": "preferred",
+      "ai_status": "missing",
+      "status": "partial",
+      "note": "i covered the airflow dags at brightfield for about six months while a teammate was out. fixed failing tasks and added two new dags",
+      "wording": "Maintained and extended Airflow DAGs for scheduled data pipelines at Brightfield Health, including adding two new workflows.",
+      "updated_at": "2026-11-05T15:20:00Z"
+    }
+  ]
+}

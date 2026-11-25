@@ -1,0 +1,13 @@
+{
+ "_doc": "EXAMPLE caps (product defaults the user can change; jobhunt/SETUP_JOBHUNT.md asks). per_company: the default limit for every company (max null = no limit), counted from submitted applications in _applications/. companies: limits a portal states (add a row whenever one does). per_cycle: how much one job-hunt cycle may do. The number of open applications is never set here: it is workflow.max_in_progress in apply_mod/config.json.",
+ "per_company": {"max": 2, "window_days": 30},
+ "companies": [
+  {"company": "Acme Logistics", "max": 3, "window_days": 180, "seen": "2026-01-15 example: limit stated on the careers portal"}
+ ],
+ "per_cycle": {
+  "submissions_per_day": 5,
+  "triage_reads": 15,
+  "browser_page_loads": 12,
+  "linkedin_searches": 4
+ }
+}

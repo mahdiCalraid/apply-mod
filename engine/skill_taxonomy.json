@@ -1,0 +1,953 @@
+{
+  "schema": "apply-skill-taxonomy/1",
+  "about": "Canonical skill names for the Skills view, so the same requirement from several jobs shows once. A broad general starting point for any field: edit, rename, add or delete entries freely. First matching entry wins, so specific entries come before general ones. `patterns` are case-insensitive regular expressions run on the requirement text, then on the posting quote. Optional `only` limits an entry to checklist requirement categories (for example [\"tool\"]). scripts/classify_skills.py applies it; scripts/apply_skill_map.py can add entries ('NEW: <name> | <category>').",
+  "categories": [
+    "Eligibility & logistics",
+    "Education & credentials",
+    "Experience (years & seniority)",
+    "Programming & data",
+    "Cloud & platforms",
+    "AI & machine learning",
+    "Security & compliance",
+    "Domain knowledge",
+    "Business functions",
+    "Consulting & client delivery",
+    "Leadership & communication"
+  ],
+  "skills": [
+    {
+      "skill": "Work authorization & sponsorship",
+      "category": "Eligibility & logistics",
+      "patterns": [
+        "authoriz",
+        "sponsor",
+        "citizen",
+        "work permit",
+        "\\bvisa\\b",
+        "eligible to work",
+        "right to work"
+      ]
+    },
+    {
+      "skill": "Security clearance",
+      "category": "Eligibility & logistics",
+      "patterns": [
+        "clearance",
+        "ts/sci",
+        "public trust"
+      ]
+    },
+    {
+      "skill": "Travel",
+      "category": "Eligibility & logistics",
+      "patterns": [
+        "\\btravel"
+      ]
+    },
+    {
+      "skill": "Driver's license & transportation",
+      "category": "Eligibility & logistics",
+      "patterns": [
+        "driver'?s licen[sc]e",
+        "reliable transportation",
+        "own vehicle"
+      ]
+    },
+    {
+      "skill": "Background check & drug screen",
+      "category": "Eligibility & logistics",
+      "patterns": [
+        "background check",
+        "drug (test|screen)"
+      ]
+    },
+    {
+      "skill": "On-site / remote / location / schedule",
+      "category": "Eligibility & logistics",
+      "patterns": [
+        "on-?site",
+        "hybrid",
+        "relocat",
+        "commut",
+        "\\boffice\\b",
+        "location",
+        "schedule",
+        "start date",
+        "non-?compete",
+        "remote",
+        "located",
+        "in-?person",
+        "\\bshifts?\\b",
+        "on-?call",
+        "weekend",
+        "overtime",
+        "time ?zone"
+      ]
+    },
+    {
+      "skill": "Certifications & licenses",
+      "category": "Education & credentials",
+      "patterns": [
+        "certif",
+        "licen[sc]e",
+        "\\bpmp\\b",
+        "\\bcpa\\b"
+      ]
+    },
+    {
+      "skill": "Degree (bachelor's, master's, Ph.D.)",
+      "category": "Education & credentials",
+      "patterns": [
+        "bachelor",
+        "master'?s",
+        "ph\\.?d",
+        "doctorate",
+        "degree",
+        "\\bm\\.?sc\\b",
+        "\\bmba\\b",
+        "diploma"
+      ]
+    },
+    {
+      "skill": "Publications & research",
+      "category": "Education & credentials",
+      "patterns": [
+        "publication",
+        "peer-review",
+        "research experience",
+        "published"
+      ]
+    },
+    {
+      "skill": "Spoken languages",
+      "category": "Leadership & communication",
+      "patterns": [
+        "fluen(t|cy) in",
+        "bilingual",
+        "multilingual",
+        "spanish",
+        "french",
+        "german",
+        "mandarin",
+        "portuguese",
+        "japanese",
+        "arabic",
+        "language skills"
+      ]
+    },
+    {
+      "skill": "Security, privacy & compliance",
+      "category": "Security & compliance",
+      "patterns": [
+        "security",
+        "privacy",
+        "compliance",
+        "hipaa",
+        "gdpr",
+        "soc ?2",
+        "\\bpci\\b",
+        "iso ?27001",
+        "\\bnist\\b",
+        "audit",
+        "risk management"
+      ]
+    },
+    {
+      "skill": "Architecture & solution design",
+      "category": "Consulting & client delivery",
+      "patterns": [
+        "architect",
+        "technical design",
+        "system design",
+        "trade-?off",
+        "reference design"
+      ]
+    },
+    {
+      "skill": "Cloud data warehouses (BigQuery, Snowflake, Redshift)",
+      "category": "Cloud & platforms",
+      "patterns": [
+        "data warehouse",
+        "\\bwarehouse\\b(?! operations)"
+      ]
+    },
+    {
+      "skill": "Microsoft Azure",
+      "category": "Cloud & platforms",
+      "patterns": [
+        "azure",
+        "microsoft fabric",
+        "entra"
+      ]
+    },
+    {
+      "skill": "AWS",
+      "category": "Cloud & platforms",
+      "patterns": [
+        "\\baws\\b",
+        "amazon web services",
+        "bedrock",
+        "sagemaker",
+        "\\bec2\\b",
+        "\\bs3\\b",
+        "lambda",
+        "redshift"
+      ]
+    },
+    {
+      "skill": "Google Cloud",
+      "category": "Cloud & platforms",
+      "patterns": [
+        "\\bgcp\\b",
+        "google cloud",
+        "vertex",
+        "bigquery",
+        "cloud run"
+      ]
+    },
+    {
+      "skill": "Databricks / Spark / Snowflake / lakehouse",
+      "category": "Cloud & platforms",
+      "patterns": [
+        "databricks",
+        "spark",
+        "snowflake",
+        "lakehouse",
+        "delta lake",
+        "synapse"
+      ]
+    },
+    {
+      "skill": "Enterprise platforms (Salesforce, ServiceNow, SAP, ERP)",
+      "category": "Cloud & platforms",
+      "patterns": [
+        "salesforce",
+        "servicenow",
+        "\\bsap\\b",
+        "\\berp\\b",
+        "\\bcrm\\b",
+        "workday",
+        "oracle",
+        "netsuite",
+        "palantir"
+      ]
+    },
+    {
+      "skill": "Cloud migration & modernization",
+      "category": "Cloud & platforms",
+      "patterns": [
+        "moderni[sz]ation",
+        "cloud transformation",
+        "digital transformation",
+        "migration"
+      ]
+    },
+    {
+      "skill": "Workflow orchestration (Airflow, Prefect, Dagster)",
+      "category": "Programming & data",
+      "patterns": [
+        "airflow",
+        "prefect",
+        "dagster",
+        "luigi",
+        "workflow orchestrat",
+        "scheduling and monitoring workflows"
+      ]
+    },
+    {
+      "skill": "Streaming & messaging (Kafka, Kinesis, Pub/Sub)",
+      "category": "Programming & data",
+      "patterns": [
+        "kafka",
+        "streaming",
+        "kinesis",
+        "pub/?sub",
+        "rabbitmq",
+        "event stream"
+      ]
+    },
+    {
+      "skill": "MLOps, DevOps & CI/CD",
+      "category": "Programming & data",
+      "patterns": [
+        "mlops",
+        "llmops",
+        "devops",
+        "ci/cd",
+        "docker",
+        "containeri",
+        "infrastructure[- ]as[- ]code",
+        "terraform",
+        "kubernetes",
+        "monitoring",
+        "deploy",
+        "\\bsre\\b",
+        "observability"
+      ]
+    },
+    {
+      "skill": "Cloud platforms (general)",
+      "category": "Cloud & platforms",
+      "patterns": [
+        "\\bcloud\\b",
+        "\\bsaas\\b"
+      ]
+    },
+    {
+      "skill": "Data engineering & pipelines",
+      "category": "Programming & data",
+      "patterns": [
+        "data engineering",
+        "\\betl\\b",
+        "\\belt\\b",
+        "pipeline",
+        "data architecture",
+        "data platform",
+        "data quality",
+        "data model",
+        "data integration",
+        "lineage"
+      ]
+    },
+    {
+      "skill": "SQL & databases",
+      "category": "Programming & data",
+      "patterns": [
+        "\\bsql\\b",
+        "database",
+        "postgres",
+        "mysql",
+        "dimensional model"
+      ]
+    },
+    {
+      "skill": "Data transformation (dbt)",
+      "category": "Programming & data",
+      "patterns": [
+        "\\bdbt\\b"
+      ]
+    },
+    {
+      "skill": "Python",
+      "category": "Programming & data",
+      "patterns": [
+        "\\bpython\\b"
+      ]
+    },
+    {
+      "skill": "Other programming languages (Java, Go, C#, C++, JavaScript, R)",
+      "category": "Programming & data",
+      "patterns": [
+        "\\bgo(lang)?\\b",
+        "\\.net",
+        "\\bc#",
+        "node\\.?js",
+        "\\bjava\\b",
+        "c\\+\\+",
+        "\\br\\b",
+        "typescript",
+        "javascript",
+        "scala",
+        "rust",
+        "kotlin",
+        "swift",
+        "\\bphp\\b",
+        "ruby",
+        "programming language"
+      ]
+    },
+    {
+      "skill": "Front-end & web development",
+      "category": "Programming & data",
+      "patterns": [
+        "react",
+        "angular",
+        "vue",
+        "front-?end",
+        "\\bhtml\\b",
+        "\\bcss\\b",
+        "web develop"
+      ]
+    },
+    {
+      "skill": "Mobile development",
+      "category": "Programming & data",
+      "patterns": [
+        "\\bios\\b",
+        "android",
+        "mobile app"
+      ]
+    },
+    {
+      "skill": "APIs, integration & microservices",
+      "category": "Programming & data",
+      "patterns": [
+        "\\bapis?\\b",
+        "microservice",
+        "integrat",
+        "event-driven",
+        "\\brest\\b",
+        "graphql"
+      ]
+    },
+    {
+      "skill": "Software engineering practices",
+      "category": "Programming & data",
+      "patterns": [
+        "software",
+        "engineering practice",
+        "\\bcode\\b",
+        "coding",
+        "testing",
+        "\\bgit\\b",
+        "agile",
+        "version control",
+        "reproducib",
+        "object-oriented",
+        "design pattern",
+        "scrum",
+        "kanban",
+        "sprint"
+      ]
+    },
+    {
+      "skill": "Data visualization & BI",
+      "category": "Programming & data",
+      "patterns": [
+        "visuali[sz]",
+        "dashboard",
+        "tableau",
+        "power ?bi",
+        "looker",
+        "storytelling",
+        "\\bbi\\b",
+        "reporting"
+      ]
+    },
+    {
+      "skill": "Spreadsheets & office tools",
+      "category": "Programming & data",
+      "patterns": [
+        "excel",
+        "spreadsheet",
+        "microsoft office",
+        "google (sheets|workspace)",
+        "powerpoint"
+      ]
+    },
+    {
+      "skill": "Knowledge graphs & ontologies",
+      "category": "AI & machine learning",
+      "patterns": [
+        "knowledge graph",
+        "ontolog",
+        "semantic web"
+      ]
+    },
+    {
+      "skill": "Graph & NoSQL databases",
+      "category": "Programming & data",
+      "patterns": [
+        "graph database",
+        "neo4j",
+        "nosql",
+        "mongodb",
+        "cassandra",
+        "dynamodb"
+      ]
+    },
+    {
+      "skill": "RAG, retrieval & vector search",
+      "category": "AI & machine learning",
+      "patterns": [
+        "\\brag\\b",
+        "retrieval",
+        "vector",
+        "embedding",
+        "semantic search",
+        "rerank"
+      ]
+    },
+    {
+      "skill": "AI agents & tool use",
+      "category": "AI & machine learning",
+      "patterns": [
+        "\\bagents?\\b",
+        "agentic",
+        "langchain",
+        "langgraph",
+        "autogen",
+        "crewai",
+        "tool use",
+        "function calling"
+      ]
+    },
+    {
+      "skill": "LLMs & generative AI",
+      "category": "AI & machine learning",
+      "patterns": [
+        "\\bllms?\\b",
+        "large language",
+        "generative",
+        "genai",
+        "\\bgpt",
+        "prompt",
+        "foundation model"
+      ]
+    },
+    {
+      "skill": "AI coding tools & developer workflow",
+      "category": "AI & machine learning",
+      "patterns": [
+        "ai coding",
+        "code assistant",
+        "ai-assisted (development|coding)"
+      ]
+    },
+    {
+      "skill": "NLP & document extraction",
+      "category": "AI & machine learning",
+      "patterns": [
+        "\\bnlp\\b",
+        "natural language",
+        "document (processing|extraction|understanding)",
+        "entity",
+        "text mining",
+        "\\bocr\\b"
+      ]
+    },
+    {
+      "skill": "AI evaluation, governance & responsible AI",
+      "category": "AI & machine learning",
+      "patterns": [
+        "governance",
+        "responsible ai",
+        "model risk",
+        "explainab",
+        "interpretab",
+        "guardrail",
+        "\\bevals?\\b",
+        "evaluation (framework|harness|set)",
+        "hallucinat",
+        "\\bbias",
+        "ethic"
+      ]
+    },
+    {
+      "skill": "Statistics, causal inference & experimentation",
+      "category": "AI & machine learning",
+      "patterns": [
+        "statistic",
+        "causal",
+        "bayesian",
+        "experimental design",
+        "a/b test",
+        "hypothesis",
+        "econometric",
+        "sample size"
+      ]
+    },
+    {
+      "skill": "Time series & forecasting",
+      "category": "AI & machine learning",
+      "patterns": [
+        "time[- ]series",
+        "forecast",
+        "anomaly detection"
+      ]
+    },
+    {
+      "skill": "Optimization & operations research",
+      "category": "AI & machine learning",
+      "patterns": [
+        "optimi[sz]ation model",
+        "operations research",
+        "linear programming",
+        "mathematical optimi[sz]ation",
+        "\\bsolver"
+      ]
+    },
+    {
+      "skill": "Simulation & scientific computing",
+      "category": "AI & machine learning",
+      "patterns": [
+        "simulation",
+        "digital twin",
+        "scientific comput",
+        "numerical method"
+      ]
+    },
+    {
+      "skill": "Computer vision & robotics",
+      "category": "AI & machine learning",
+      "patterns": [
+        "computer vision",
+        "robotic",
+        "image (processing|recognition)",
+        "object detection"
+      ]
+    },
+    {
+      "skill": "Machine learning & deep learning",
+      "category": "AI & machine learning",
+      "patterns": [
+        "machine learning",
+        "\\bml\\b",
+        "deep learning",
+        "neural",
+        "predictive",
+        "model(l)?ing",
+        "data scien",
+        "classification",
+        "clustering",
+        "\\bai\\b",
+        "artificial intelligence",
+        "fine-?tun",
+        "pytorch",
+        "tensorflow",
+        "scikit"
+      ]
+    },
+    {
+      "skill": "Product management",
+      "category": "Business functions",
+      "patterns": [
+        "product manag",
+        "roadmap",
+        "product strategy",
+        "user stor"
+      ]
+    },
+    {
+      "skill": "Project & program management",
+      "category": "Business functions",
+      "patterns": [
+        "project manag",
+        "program manag",
+        "\\bpmo\\b",
+        "delivery manag",
+        "timeline",
+        "milestone"
+      ]
+    },
+    {
+      "skill": "Sales & business development",
+      "category": "Business functions",
+      "patterns": [
+        "\\bsales\\b",
+        "business development",
+        "quota",
+        "pipeline generation",
+        "account (executive|manag)",
+        "prospect",
+        "closing deals",
+        "pre-?sales"
+      ]
+    },
+    {
+      "skill": "Marketing & content",
+      "category": "Business functions",
+      "patterns": [
+        "marketing",
+        "\\bseo\\b",
+        "campaign",
+        "brand",
+        "content (strategy|creation|writing)",
+        "social media",
+        "copywrit"
+      ]
+    },
+    {
+      "skill": "Design & user experience",
+      "category": "Business functions",
+      "patterns": [
+        "\\bux\\b",
+        "\\bui\\b",
+        "user experience",
+        "user research",
+        "figma",
+        "design system",
+        "usability"
+      ]
+    },
+    {
+      "skill": "Finance, accounting & budgeting",
+      "category": "Business functions",
+      "patterns": [
+        "accounting",
+        "financial (model|analysis|planning|report)",
+        "\\bfp&a\\b",
+        "budget",
+        "forecasting revenue",
+        "\\bgaap\\b"
+      ]
+    },
+    {
+      "skill": "People, HR & recruiting",
+      "category": "Business functions",
+      "patterns": [
+        "recruit",
+        "talent acquisition",
+        "human resources",
+        "\\bhr\\b",
+        "onboarding employees",
+        "payroll"
+      ]
+    },
+    {
+      "skill": "Customer support & success",
+      "category": "Business functions",
+      "patterns": [
+        "customer (support|success|service)",
+        "help ?desk",
+        "ticket",
+        "contact center"
+      ]
+    },
+    {
+      "skill": "Operations & process improvement",
+      "category": "Business functions",
+      "patterns": [
+        "process improvement",
+        "lean",
+        "six sigma",
+        "continuous improvement",
+        "operations (management|strategy)",
+        "standard operating",
+        "\\bsops?\\b"
+      ]
+    },
+    {
+      "skill": "Healthcare & life sciences",
+      "category": "Domain knowledge",
+      "patterns": [
+        "healthcare",
+        "health care",
+        "clinical",
+        "pharma",
+        "life science",
+        "biotech",
+        "medical",
+        "patient",
+        "\\bdrug",
+        "\\bfda\\b",
+        "payer",
+        "provider"
+      ]
+    },
+    {
+      "skill": "Financial services & insurance",
+      "category": "Domain knowledge",
+      "patterns": [
+        "banking",
+        "financial services",
+        "fintech",
+        "insurance",
+        "actuar",
+        "capital markets",
+        "payments"
+      ]
+    },
+    {
+      "skill": "Legal & professional services",
+      "category": "Domain knowledge",
+      "patterns": [
+        "legal",
+        "law firm",
+        "professional services"
+      ]
+    },
+    {
+      "skill": "Government & public sector",
+      "category": "Domain knowledge",
+      "patterns": [
+        "government",
+        "public sector",
+        "state agency",
+        "federal",
+        "municipal"
+      ]
+    },
+    {
+      "skill": "Education",
+      "category": "Domain knowledge",
+      "patterns": [
+        "higher[- ]ed",
+        "\\bk-?12\\b",
+        "education(al)? (technology|sector|institution)",
+        "edtech",
+        "learning science"
+      ]
+    },
+    {
+      "skill": "Manufacturing, supply chain & logistics",
+      "category": "Domain knowledge",
+      "patterns": [
+        "supply chain",
+        "manufactur",
+        "logistics",
+        "industrial",
+        "warehouse operations",
+        "procurement",
+        "inventory"
+      ]
+    },
+    {
+      "skill": "Retail, e-commerce & consumer goods",
+      "category": "Domain knowledge",
+      "patterns": [
+        "retail",
+        "e-?commerce",
+        "consumer (goods|products)",
+        "\\bcpg\\b"
+      ]
+    },
+    {
+      "skill": "Energy, utilities & climate",
+      "category": "Domain knowledge",
+      "patterns": [
+        "energy",
+        "utilit(y|ies)",
+        "oil and gas",
+        "renewable",
+        "climate",
+        "sustainab"
+      ]
+    },
+    {
+      "skill": "Media, telecom & entertainment",
+      "category": "Domain knowledge",
+      "patterns": [
+        "media",
+        "telecom",
+        "entertainment",
+        "gaming",
+        "advertising"
+      ]
+    },
+    {
+      "skill": "Connected products & IoT",
+      "category": "Domain knowledge",
+      "patterns": [
+        "\\biot\\b",
+        "internet of things",
+        "connected (device|product)s?",
+        "embedded",
+        "sensor"
+      ]
+    },
+    {
+      "skill": "Startup & product building",
+      "category": "Domain knowledge",
+      "patterns": [
+        "startup",
+        "start-up",
+        "entrepreneur",
+        "founder",
+        "0 ?(to|-) ?1"
+      ]
+    },
+    {
+      "skill": "Business acumen, ROI & commercial skills",
+      "category": "Consulting & client delivery",
+      "patterns": [
+        "\\broi\\b",
+        "business case",
+        "commercial",
+        "negotiat",
+        "value (assessment|realization)",
+        "p&l"
+      ]
+    },
+    {
+      "skill": "Consulting & client-facing delivery",
+      "category": "Consulting & client delivery",
+      "patterns": [
+        "consult",
+        "client",
+        "customer-facing",
+        "forward[- ]deployed",
+        "solution design",
+        "solutions (architect|engineer)",
+        "proposal",
+        "workshop",
+        "requirements gathering",
+        "implementation"
+      ]
+    },
+    {
+      "skill": "Teaching, training & enablement",
+      "category": "Leadership & communication",
+      "patterns": [
+        "teach",
+        "\\btrain(ing)? (others|users|staff|teams)",
+        "enablement",
+        "upskill",
+        "curriculum"
+      ]
+    },
+    {
+      "skill": "Problem solving & ambiguity",
+      "category": "Leadership & communication",
+      "patterns": [
+        "problem[- ]solving",
+        "ambigu",
+        "analytical",
+        "critical thinking",
+        "self-?(starter|directed)",
+        "pragmatic",
+        "fast-paced"
+      ]
+    },
+    {
+      "skill": "Leadership, management & mentoring",
+      "category": "Leadership & communication",
+      "patterns": [
+        "\\blead",
+        "manag",
+        "mentor",
+        "supervis",
+        "coach",
+        "ownership",
+        "direct reports"
+      ]
+    },
+    {
+      "skill": "Communication & stakeholder management",
+      "category": "Leadership & communication",
+      "patterns": [
+        "communicat",
+        "stakeholder",
+        "executive",
+        "present",
+        "writing",
+        "written",
+        "verbal",
+        "collaborat",
+        "cross-functional",
+        "partner",
+        "interpersonal"
+      ]
+    },
+    {
+      "skill": "Teamwork",
+      "category": "Leadership & communication",
+      "patterns": [
+        "\\bteam\\b",
+        "teamwork",
+        "team player"
+      ]
+    },
+    {
+      "skill": "Years of experience (general)",
+      "category": "Experience (years & seniority)",
+      "patterns": [
+        "\\byears?\\b",
+        "experience",
+        "track record",
+        "\\bsenior\\b",
+        "proven"
+      ]
+    }
+  ]
+}

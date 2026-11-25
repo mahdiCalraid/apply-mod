@@ -1,0 +1,33 @@
+{
+ "_doc": "EXAMPLE for a fictional person (Alex Rivera, data engineer near Boulder, CO). jobhunt/SETUP_JOBHUNT.md builds the user's own scoring.json from their answers; never use these values for a real user. Score 0-100 = 10 base + best title family + bonuses + keyword hits (2 each, up to keywords.points) + seniority + location + recency (+5 if <= 3 days old, -10 if older than max_age_days) - 10 if pay tops out under salary_floor (0 = off). Blockers: action 'skip' forces bucket skip, 'review' caps it at review. Patterns are case-insensitive Python regular expressions.",
+ "title_include": "data engineer|analytics engineer|data platform|etl|data pipeline|data warehouse|dataops|data infrastructure",
+ "title_exclude": "intern\\b|internship|\\bjunior\\b|\\bjr\\.?\\b|entry.level|new grad|recruit|sourcer|talent acquisition|sales development",
+ "families": [
+  {"name": "data_engineer", "points": 40, "pattern": "data engineer|data platform engineer|dataops engineer"},
+  {"name": "analytics_engineer", "points": 34, "pattern": "analytics engineer|bi engineer"},
+  {"name": "data_infrastructure", "points": 28, "pattern": "data infrastructure|data pipeline|etl developer|data warehouse"}
+ ],
+ "bonuses": [
+  {"name": "logistics", "points": 10, "pattern": "logistics|supply chain|freight|shipping|fleet|warehouse management"}
+ ],
+ "keywords": {"label": "core skills", "points": 10, "pattern": "sql|python|dbt|airflow|spark|snowflake|bigquery|kafka|data model\\w*|orchestration"},
+ "seniority": {"points": 5, "pattern": "senior|\\bsr\\b|staff|lead|principal"},
+ "location": {
+  "points": 15,
+  "_doc": "local_places empty = use home_base, city_state and nearby_places from apply_mod/config.json. local_region_patterns catch 'City, ST' listings in the home region (still checked by Claude). remote_ok false = remote jobs are out of scope. remote_ok_markers: words in a remote job's location that mean it is inside remote_scope; remote_excluded_markers: places that mean it is outside. nationwide_markers: a bare country listing, flagged 'confirm it is remote'.",
+  "local_places": [],
+  "local_region_patterns": [", co\\b", "\\bcolorado\\b"],
+  "remote_ok": true,
+  "remote_ok_markers": ["united states", "usa", "u.s.", "us remote", "remote us", "remote, us", "anywhere in the us", "north america", "americas", "worldwide", "anywhere"],
+  "remote_excluded_markers": ["canada", "united kingdom", "uk", "london", "emea", "europe", "germany", "india", "poland", "brazil", "latam", "mexico", "philippines", "australia", "singapore", "japan", "ireland", "netherlands", "spain", "france", "apac"],
+  "nationwide_markers": ["united states", "usa", "us", "u.s."]
+ },
+ "blockers": [
+  {"name": "clearance", "action": "skip", "pattern": "security clearance|secret clearance|ts/sci|top secret|polygraph|active clearance|clearance required"},
+  {"name": "heavy_travel", "action": "review", "pattern": "travel(ing)?\\s+(up to\\s+)?(5\\d|[6-9]\\d|100)\\s?%|(5\\d|[6-9]\\d)%\\s+travel"},
+  {"name": "commission_only", "action": "skip", "pattern": "commission.only|100% commission"}
+ ],
+ "buckets": {"apply": 72, "review": 52},
+ "salary_floor": 0,
+ "max_age_days": 30
+}

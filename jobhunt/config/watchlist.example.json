@@ -1,0 +1,10 @@
+{
+ "_doc": "EXAMPLE watchlist (fictional companies; these boards do not exist). Companies whose career boards discover.py reads every run through the boards' public job APIs. ats: greenhouse | ashby | lever (board = the slug in boards.greenhouse.io/<slug>, jobs.ashbyhq.com/<slug>, jobs.lever.co/<slug>), smartrecruiters (board = company id; optional country code), workday (tenant, wd, site from https://<tenant>.<wd>.myworkdayjobs.com/<site>). Workday and SmartRecruiters need keyword searches: 'queries', else queries.json ats_search_terms. 'bonus' names a scoring.json bonus that applies to every job here. 'disabled': true pauses a board (do this after two failures in a row).",
+ "companies": [
+  {"company": "Acme Analytics", "ats": "greenhouse", "board": "acmeanalytics"},
+  {"company": "Acme Logistics", "ats": "ashby", "board": "acme-logistics", "bonus": "logistics"},
+  {"company": "Example Freight Co", "ats": "lever", "board": "examplefreight", "bonus": "logistics"},
+  {"company": "Example Retail Group", "ats": "workday", "tenant": "exampleretail", "wd": "wd1", "site": "External", "queries": ["data engineer", "analytics engineer"]},
+  {"company": "Example Media", "ats": "smartrecruiters", "board": "ExampleMedia", "country": "us", "disabled": true}
+ ]
+}
